@@ -1,2 +1,5 @@
 [font]
 normal = { family = "IosevkaTermNerdFont", style="Regular" }
+bold = { family = "IosevkaTermNerdFont", style="Bold" }
+italic = { family = "IosevkaTermNerdFont", style="Italic" }
+bold_italic = { family = "IosevkaTermNerdFont", style="Bold Italic" }
