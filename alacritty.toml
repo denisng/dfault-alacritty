@@ -2,4 +2,5 @@
 import = [
     "~/.config/alacritty/font.toml",
     "~/.config/alacritty/window.toml",
+    "~/.config/alacritty/keyboard.toml",
 ]
