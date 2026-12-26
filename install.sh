@@ -5,6 +5,9 @@ CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}"
 
 echo -e "dfault-alacritty Installation [START]\n"
 
+if [ -d "$CONFIG_DIR/alacritty" ] && [ ! -L "$CONFIG_DIR/alacritty" ]; then
+    rm -rf -- "$CONFIG_DIR/alacritty"
+fi
 ln -sfnv "$SCRIPT_DIR" "$CONFIG_DIR/alacritty"
 
 case "$(uname -s)" in
