@@ -3,4 +3,6 @@ import = [
     "~/.config/alacritty/font.toml",
     "~/.config/alacritty/window.toml",
     "~/.config/alacritty/keyboard.toml",
+    #"~/.config/alacritty/theme/catppuccin-macchiato.toml",
+    "~/.config/alacritty/theme/catppuccin-mocha.toml",
 ]

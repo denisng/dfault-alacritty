@@ -5,17 +5,14 @@ CONFIG_DIR="${XDG_CONFIG_HOME:-$HOME/.config}"
 
 echo -e "dfault-alacritty Installation [START]\n"
 
-mkdir -p "$CONFIG_DIR/alacritty"
-ln -sfnv "$SCRIPT_DIR/alacritty.toml" "$CONFIG_DIR/alacritty/alacritty.toml"
-ln -sfnv "$SCRIPT_DIR/font.toml" "$CONFIG_DIR/alacritty/font.toml"
-ln -sfnv "$SCRIPT_DIR/window.toml" "$CONFIG_DIR/alacritty/window.toml"
+ln -sfnv "$SCRIPT_DIR" "$CONFIG_DIR/alacritty"
 
 case "$(uname -s)" in
 	Linux*)
-		ln -sfnv "$SCRIPT_DIR/keyboard-linux.toml" "$CONFIG_DIR/alacritty/keyboard.toml"
+		ln -sfnv "$SCRIPT_DIR/keyboard-linux.toml" "$SCRIPT_DIR/keyboard.toml"
 		;;
 	Darwin*)
-		ln -sfnv "$SCRIPT_DIR/keyboard-macos.toml" "$CONFIG_DIR/alacritty/keyboard.toml"
+		ln -sfnv "$SCRIPT_DIR/keyboard-macos.toml" "$SCRIPT_DIR/keyboard.toml"
 		;;
 	*)
 		echo "[ERROR] Unsupported OS: $(uname -s)"
